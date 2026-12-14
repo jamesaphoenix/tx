@@ -62,8 +62,8 @@
   },
   "dependencies": {
     "chokidar": "^5.0.0",
-    "effect": "^3.22.2",
-    "fast-xml-parser": "^5.2.0"
+    "effect": "^3.22.6",
+    "fast-xml-parser": "^5.12.1"
   },
   "peerDependencies": {
     "vitest": "^5.0.1"
